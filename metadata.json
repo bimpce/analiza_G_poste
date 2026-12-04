@@ -1,0 +1,6 @@
+{
+  "name": "Poštni Pregled",
+  "description": "Povzetek in poročilo vseh edinstvenih e-poštnih naslovov pošiljateljev iz Gmaila (All Mail) s številom prispelih sporočil in izvozom v CSV ali JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
